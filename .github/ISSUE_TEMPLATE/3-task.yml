@@ -1,0 +1,10 @@
+name: Task
+description: Du travail à faire qui n'est ni un bug ni une feature (refactor, config, mise à jour...)
+type: Task
+body:
+  - type: textarea
+    id: todo
+    attributes:
+      label: Ce qu'il faut faire
+    validations:
+      required: true

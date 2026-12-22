@@ -1,0 +1,24 @@
+name: Bug
+description: Quelque chose ne marche pas comme prévu
+type: Bug
+body:
+  - type: textarea
+    id: actual
+    attributes:
+      label: Ce qui se passe
+      description: Ajoute une capture ou les logs si tu en as, sans token ni donnée perso.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Ce qui devrait se passer
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Comment le reproduire
+      placeholder: |
+        1. 
+        2. 

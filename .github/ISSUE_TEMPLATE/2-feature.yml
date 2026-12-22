@@ -1,0 +1,16 @@
+name: Feature
+description: Un ajout ou une amélioration
+type: Feature
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Le besoin
+      description: Le problème à régler, ou ce que ça apporte.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: L'idée
+      description: Comment tu vois la chose, même en gros.
