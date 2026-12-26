@@ -9,7 +9,7 @@
 <br>
 <br>
 
-**Studio français spécialisé dans le développement d’expériences multijoueurs sur les licences Rockstar Games.**
+**Studio français spécialisé dans le développement d’expériences multijoueurs au sein des univers de Rockstar Games.**
 
 <br>
 
@@ -19,15 +19,17 @@
 
 <br>
 
-## Qui sommes-nous
+## Qui sommes-nous ?
 
-**iD Studio** conçoit et maintient en interne tout ce qui fait vivre un serveur de roleplay : le gameplay, les outils communautaires, l'infrastructure et les services web.
+**iD Studio** est un studio de développement français indépendant qui conçoit et développe ses propres expériences multijoueurs.
+
+Nous maîtrisons en interne l’ensemble de la chaîne de développement, des mécaniques de gameplay à l’infrastructure technique, en passant par les interfaces, les outils communautaires et les services web.
 
 ## Nos dépôts
 
-L'essentiel de notre code est **propriétaire et privé**.
+L’essentiel de notre code source est **propriétaire et privé**.
 
-Pour toute question technique, partenariat ou candidature au sein de l'équipe, rejoignez le [Discord d'iD Studio](https://discord.gg/5zVtGWfUDt).
+Pour toute question technique, demande de partenariat ou candidature, rejoignez le [Discord d’iD Studio](https://discord.gg/5zVtGWfUDt).
 
 <br>
 
@@ -36,17 +38,19 @@ Pour toute question technique, partenariat ou candidature au sein de l'équipe, 
 
 <br>
 
-**French studio specialized in developing multiplayer experiences on Rockstar Games franchises.**
+**French studio specialized in developing multiplayer experiences within the worlds of Rockstar Games.**
 
 ## Who we are
 
-**iD Studio** designs and maintains in-house everything that brings a roleplay server to life: gameplay, community tooling, infrastructure and web services.
+**iD Studio** is an independent French development studio that designs and builds its own multiplayer experiences.
+
+We handle the entire development chain in-house, from gameplay mechanics to technical infrastructure, including interfaces, community tools and web services.
 
 ## Our repositories
 
-Most of our code is **proprietary and private**.
+Most of our source code is **proprietary and private**.
 
-For technical questions, partnerships or team applications, join the [iD Studio Discord](https://discord.gg/5zVtGWfUDt).
+For technical questions, partnership requests or applications, join the [iD Studio Discord](https://discord.gg/5zVtGWfUDt).
 
 </details>
 
