@@ -9,7 +9,7 @@
 <br>
 <br>
 
-**Studio de développement français, spécialisé dans le roleplay sur GTA V.**
+**Studio français spécialisé dans le développement d’expériences multijoueurs sur les licences Rockstar Games.**
 
 <br>
 
@@ -36,7 +36,7 @@ Pour toute question technique, partenariat ou candidature au sein de l'équipe, 
 
 <br>
 
-**French development studio, specialized in GTA V roleplay.**
+**French studio specialized in developing multiplayer experiences on Rockstar Games franchises.**
 
 ## Who we are
 
